@@ -1,0 +1,1 @@
+Class de chargement des fichiers (JSON) du logiciel de level design 2d Tiled
